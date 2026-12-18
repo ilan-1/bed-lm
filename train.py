@@ -3,7 +3,7 @@ import torch
 from bedlm import BEDLM, CharLM, build_vocab, split_words, encode_words, SPECIALS
 
 p = argparse.ArgumentParser()
-p.add_argument("--model", choices=["bed", "char", "bpe"], required=True)
+p.add_argument("--model", choices=["bed", "bedp", "char", "bpe"], required=True)
 p.add_argument("--data", default="data/shakespeare.txt")
 p.add_argument("--minutes", type=float, default=12)
 p.add_argument("--batch", type=int, default=32)
@@ -42,6 +42,16 @@ if a.model == "bed":
     va = encode_words(split_words(val_txt, a.L), stoi, a.L)
     span = a.ctx_words + 1
     model = BEDLM(V, a.L, a.ctx_words, a.d_byte, a.d, 4, a.n_enc, a.n_back, a.n_dec)
+elif a.model == "bedp":
+    # padding-free BED-LM: flat char stream + word start offsets; a sample is T+1 word indices
+    from packed import PackedBEDLM
+    def flat(txt):
+        ws = split_words(txt, a.L)
+        lens = torch.tensor([len(w) for w in ws])
+        return torch.tensor([stoi[c] for c in txt]), torch.cat([torch.zeros(1, dtype=torch.long), torch.cumsum(lens, 0)])
+    tr, va = flat(train_txt), flat(val_txt)
+    span = a.ctx_words + 1
+    model = PackedBEDLM(V, a.L, a.ctx_words, a.d_byte, a.d, 4, a.n_enc, a.n_back, a.n_dec)
 elif a.model == "bpe":
     # GPT-2 style byte-level BPE, trained on the training split only
     from tokenizers import Tokenizer, models, trainers, pre_tokenizers, decoders
@@ -72,6 +82,10 @@ print(f"{a.model}: {n_params/1e6:.2f}M params, vocab {V}", flush=True)
 
 
 def batch(data, bs, gen=None):
+    if a.model == "bedp":
+        ids, starts = data
+        ix = torch.randint(0, len(starts) - 1 - span, (bs,), generator=gen)
+        return ids, starts, ix[:, None] + torch.arange(span)
     ix = torch.randint(0, len(data) - span, (bs,), generator=gen)
     return torch.stack([data[i:i + span] for i in ix])
 
@@ -119,6 +133,8 @@ prompt_txt = "ROMEO:\nWhat light through yonder window "
 if a.model == "bed":
     pw = encode_words(split_words(prompt_txt, a.L), stoi, a.L)
     sample = model.generate(pw, 80, itos)
+elif a.model == "bedp":
+    sample = model.generate([[stoi[c] for c in w] for w in split_words(prompt_txt, a.L)], 80, itos)
 elif a.model == "bpe":
     sample = model.generate(torch.tensor(tok.encode(prompt_txt).ids), 100, tok.decode, mask_specials=False)
 else:

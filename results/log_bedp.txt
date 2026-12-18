@@ -1,0 +1,16 @@
+bedp: 3.86M params, vocab 69
+{"step": 200, "minutes": 2.18, "train_bpc": 2.7989, "val_bpc": 2.8652, "chars_seen": 1603158, "chars_per_sec": 12255}
+{"step": 400, "minutes": 4.62, "train_bpc": 2.5186, "val_bpc": 2.6405, "chars_seen": 3210526, "chars_per_sec": 11588}
+{"step": 600, "minutes": 6.61, "train_bpc": 2.4006, "val_bpc": 2.5329, "chars_seen": 4817977, "chars_per_sec": 12153}
+{"step": 800, "minutes": 8.62, "train_bpc": 2.2451, "val_bpc": 2.4526, "chars_seen": 6422438, "chars_per_sec": 12412}
+{"step": 1000, "minutes": 10.71, "train_bpc": 2.2238, "val_bpc": 2.4138, "chars_seen": 8027897, "chars_per_sec": 12497}
+{"step": 1119, "minutes": 12.0, "train_bpc": 2.2751, "val_bpc": 2.3998, "chars_seen": 8983521, "chars_per_sec": 12475}
+SAMPLE:
+ROMEO:
+What light through yonder window here have this citizenss,
+Come the puntages in this, desired, first now;
+But then I woe melimves, accome should, name man that,
+And day do going peary wear these and gracious beexer him,
+In they bear appropy my grace but by many soln do,
+And must my from them best, he to true both.
+Now and then by them, and see-

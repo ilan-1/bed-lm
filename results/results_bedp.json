@@ -1,0 +1,74 @@
+{
+ "args": {
+  "model": "bedp",
+  "data": "data/shakespeare.txt",
+  "minutes": 12.0,
+  "batch": 32,
+  "ctx_words": 64,
+  "ctx_chars": 256,
+  "L": 12,
+  "bpe_vocab": 1024,
+  "ctx_tokens": 0,
+  "d": 256,
+  "n_back": 4,
+  "n_enc": 1,
+  "n_dec": 2,
+  "d_byte": 128,
+  "lr": 0.001,
+  "eval_every": 200,
+  "tag": "",
+  "seed": 0
+ },
+ "params": 3858245,
+ "log": [
+  {
+   "step": 200,
+   "minutes": 2.18,
+   "train_bpc": 2.7989,
+   "val_bpc": 2.8652,
+   "chars_seen": 1603158,
+   "chars_per_sec": 12255
+  },
+  {
+   "step": 400,
+   "minutes": 4.62,
+   "train_bpc": 2.5186,
+   "val_bpc": 2.6405,
+   "chars_seen": 3210526,
+   "chars_per_sec": 11588
+  },
+  {
+   "step": 600,
+   "minutes": 6.61,
+   "train_bpc": 2.4006,
+   "val_bpc": 2.5329,
+   "chars_seen": 4817977,
+   "chars_per_sec": 12153
+  },
+  {
+   "step": 800,
+   "minutes": 8.62,
+   "train_bpc": 2.2451,
+   "val_bpc": 2.4526,
+   "chars_seen": 6422438,
+   "chars_per_sec": 12412
+  },
+  {
+   "step": 1000,
+   "minutes": 10.71,
+   "train_bpc": 2.2238,
+   "val_bpc": 2.4138,
+   "chars_seen": 8027897,
+   "chars_per_sec": 12497
+  },
+  {
+   "step": 1119,
+   "minutes": 12.0,
+   "train_bpc": 2.2751,
+   "val_bpc": 2.3998,
+   "chars_seen": 8983521,
+   "chars_per_sec": 12475
+  }
+ ],
+ "sample": "ROMEO:\nWhat light through yonder window here have this citizenss,\nCome the puntages in this, desired, first now;\nBut then I woe melimves, accome should, name man that,\nAnd day do going peary wear these and gracious beexer him,\nIn they bear appropy my grace but by many soln do,\nAnd must my from them best, he to true both.\nNow and then by them, and see-"
+}
