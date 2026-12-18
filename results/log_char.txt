@@ -1,0 +1,17 @@
+char: 3.26M params, vocab 69
+{"step": 200, "minutes": 2.94, "train_bpc": 3.5012, "val_bpc": 3.5238, "chars_seen": 1638400, "chars_per_sec": 9276}
+{"step": 400, "minutes": 6.1, "train_bpc": 3.2897, "val_bpc": 3.349, "chars_seen": 3276800, "chars_per_sec": 8950}
+{"step": 600, "minutes": 9.26, "train_bpc": 2.8913, "val_bpc": 2.9934, "chars_seen": 4915200, "chars_per_sec": 8848}
+{"step": 767, "minutes": 12.0, "train_bpc": 2.7765, "val_bpc": 2.8761, "chars_seen": 6283264, "chars_per_sec": 8723}
+SAMPLE:
+ROMEO:
+What light through yonder window hutheers:
+Fith prosich austig the shatt way to a sull'd of ith
+What hin a guciced on waith for lind yeu,
+When me with parere of and my me ment thy mak.
+
+POF ClORINA:
+Somy fit tis wite los, take thes
+I may upad the the deeas iten tho puposs!
+I Shave part your whou did bucht wee and they nour
+Tukis therus the sof the thi

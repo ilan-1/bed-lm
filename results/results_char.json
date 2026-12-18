@@ -1,0 +1,56 @@
+{
+ "args": {
+  "model": "char",
+  "data": "../data/shakespeare.txt",
+  "minutes": 12.0,
+  "batch": 32,
+  "ctx_words": 64,
+  "ctx_chars": 256,
+  "L": 12,
+  "d": 256,
+  "n_back": 4,
+  "n_enc": 1,
+  "n_dec": 2,
+  "d_byte": 128,
+  "lr": 0.001,
+  "eval_every": 200,
+  "tag": "",
+  "seed": 0
+ },
+ "params": 3260485,
+ "log": [
+  {
+   "step": 200,
+   "minutes": 2.94,
+   "train_bpc": 3.5012,
+   "val_bpc": 3.5238,
+   "chars_seen": 1638400,
+   "chars_per_sec": 9276
+  },
+  {
+   "step": 400,
+   "minutes": 6.1,
+   "train_bpc": 3.2897,
+   "val_bpc": 3.349,
+   "chars_seen": 3276800,
+   "chars_per_sec": 8950
+  },
+  {
+   "step": 600,
+   "minutes": 9.26,
+   "train_bpc": 2.8913,
+   "val_bpc": 2.9934,
+   "chars_seen": 4915200,
+   "chars_per_sec": 8848
+  },
+  {
+   "step": 767,
+   "minutes": 12.0,
+   "train_bpc": 2.7765,
+   "val_bpc": 2.8761,
+   "chars_seen": 6283264,
+   "chars_per_sec": 8723
+  }
+ ],
+ "sample": "ROMEO:\nWhat light through yonder window hutheers:\nFith prosich austig the shatt way to a sull'd of ith\nWhat hin a guciced on waith for lind yeu,\nWhen me with parere of and my me ment thy mak.\n\nPOF ClORINA:\nSomy fit tis wite los, take thes\nI may upad the the deeas iten tho puposs!\nI Shave part your whou did bucht wee and they nour\nTukis therus the sof the thi"
+}

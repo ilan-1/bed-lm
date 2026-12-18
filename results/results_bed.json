@@ -1,0 +1,64 @@
+{
+ "args": {
+  "model": "bed",
+  "data": "../data/shakespeare.txt",
+  "minutes": 12.0,
+  "batch": 32,
+  "ctx_words": 64,
+  "ctx_chars": 256,
+  "L": 12,
+  "d": 256,
+  "n_back": 4,
+  "n_enc": 1,
+  "n_dec": 2,
+  "d_byte": 128,
+  "lr": 0.001,
+  "eval_every": 200,
+  "tag": "",
+  "seed": 0
+ },
+ "params": 3858245,
+ "log": [
+  {
+   "step": 200,
+   "minutes": 2.6,
+   "train_bpc": 2.8016,
+   "val_bpc": 2.8533,
+   "chars_seen": 1605952,
+   "chars_per_sec": 10285
+  },
+  {
+   "step": 400,
+   "minutes": 5.05,
+   "train_bpc": 2.4703,
+   "val_bpc": 2.6537,
+   "chars_seen": 3211971,
+   "chars_per_sec": 10601
+  },
+  {
+   "step": 600,
+   "minutes": 7.52,
+   "train_bpc": 2.4307,
+   "val_bpc": 2.5443,
+   "chars_seen": 4819572,
+   "chars_per_sec": 10679
+  },
+  {
+   "step": 800,
+   "minutes": 9.93,
+   "train_bpc": 2.3351,
+   "val_bpc": 2.4817,
+   "chars_seen": 6424536,
+   "chars_per_sec": 10783
+  },
+  {
+   "step": 972,
+   "minutes": 12.0,
+   "train_bpc": 2.2466,
+   "val_bpc": 2.4576,
+   "chars_seen": 7803447,
+   "chars_per_sec": 10834
+  }
+ ],
+ "sample": "ROMEO:\nWhat light through yonder window huther as this citizens groan.\nFor purtages thou is the cannamentior: Romeo, friend yet,\nI will spare, my should, name man thy fall dold King.\nHe pear own return, then dist the grant enver purch!\nShall I pardis, and but your name, not\nLike them the king confess stright but the party?\nNow and the shoould hath than with not think."
+}

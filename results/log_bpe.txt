@@ -1,0 +1,23 @@
+bpe: vocab 1024, 2.26 chars/token, context 113 tokens
+bpe: 3.71M params, vocab 1024
+{"step": 200, "minutes": 1.15, "train_bpc": 2.3369, "val_bpc": 2.6, "chars_seen": 1764745, "chars_per_sec": 25539}
+{"step": 400, "minutes": 2.28, "train_bpc": 2.1571, "val_bpc": 2.4872, "chars_seen": 3530488, "chars_per_sec": 25783}
+{"step": 600, "minutes": 3.42, "train_bpc": 2.0335, "val_bpc": 2.3771, "chars_seen": 5296711, "chars_per_sec": 25824}
+{"step": 800, "minutes": 5.83, "train_bpc": 1.8721, "val_bpc": 2.3035, "chars_seen": 7059534, "chars_per_sec": 20180}
+{"step": 1000, "minutes": 6.93, "train_bpc": 1.775, "val_bpc": 2.275, "chars_seen": 8824231, "chars_per_sec": 21231}
+{"step": 1200, "minutes": 8.0, "train_bpc": 1.6857, "val_bpc": 2.2551, "chars_seen": 10590874, "chars_per_sec": 22058}
+{"step": 1400, "minutes": 9.12, "train_bpc": 1.7001, "val_bpc": 2.2475, "chars_seen": 12354318, "chars_per_sec": 22583}
+{"step": 1600, "minutes": 10.28, "train_bpc": 1.6107, "val_bpc": 2.2491, "chars_seen": 14121027, "chars_per_sec": 22894}
+{"step": 1800, "minutes": 11.46, "train_bpc": 1.6091, "val_bpc": 2.2495, "chars_seen": 15888214, "chars_per_sec": 23098}
+{"step": 1889, "minutes": 12.0, "train_bpc": 1.6315, "val_bpc": 2.2492, "chars_seen": 16672560, "chars_per_sec": 23154}
+SAMPLE:
+ROMEO:
+What light through yonder window illains,
+Which, doth not so full of strength,
+Dil'd from thyself, power rime of heart,
+Lestrug out, as I, as would,
+We may, forget, I'll desert our went.
+
+ROMEO:
+And I'll underged you pity the soul that moved:
+Not were prouderipted, not, there's

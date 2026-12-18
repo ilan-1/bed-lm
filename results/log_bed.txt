@@ -1,0 +1,15 @@
+bed: 3.86M params, vocab 69
+{"step": 200, "minutes": 2.6, "train_bpc": 2.8016, "val_bpc": 2.8533, "chars_seen": 1605952, "chars_per_sec": 10285}
+{"step": 400, "minutes": 5.05, "train_bpc": 2.4703, "val_bpc": 2.6537, "chars_seen": 3211971, "chars_per_sec": 10601}
+{"step": 600, "minutes": 7.52, "train_bpc": 2.4307, "val_bpc": 2.5443, "chars_seen": 4819572, "chars_per_sec": 10679}
+{"step": 800, "minutes": 9.93, "train_bpc": 2.3351, "val_bpc": 2.4817, "chars_seen": 6424536, "chars_per_sec": 10783}
+{"step": 972, "minutes": 12.0, "train_bpc": 2.2466, "val_bpc": 2.4576, "chars_seen": 7803447, "chars_per_sec": 10834}
+SAMPLE:
+ROMEO:
+What light through yonder window huther as this citizens groan.
+For purtages thou is the cannamentior: Romeo, friend yet,
+I will spare, my should, name man thy fall dold King.
+He pear own return, then dist the grant enver purch!
+Shall I pardis, and but your name, not
+Like them the king confess stright but the party?
+Now and the shoould hath than with not think.
